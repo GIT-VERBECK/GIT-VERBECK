@@ -39,7 +39,7 @@ SELECT
   <a href="https://github.com/GIT-VERBECK">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://cd.linkedin.com/in/jean-marc-verbeck-5764ab317">
+  <a href="www.linkedin.com/in/luya-verbeck-jean-marc-5764ab317">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:jeanmarcverbeck.dev@gmail.com">
