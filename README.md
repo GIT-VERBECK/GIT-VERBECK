@@ -9,9 +9,6 @@
 </p>
 -->
 ---
-
-[![Check out GIT-VERBECK's profile on stardev.io](https://stardev.io/developers/GIT-VERBECK/badge/languages/global.svg)](https://stardev.io/developers/GIT-VERBECK)
-
 ## 📑 About Me
 
 ```sql
